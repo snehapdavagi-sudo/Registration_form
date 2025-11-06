@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="script.js"></script>
+
+</head>
+<body>
+<div class="container">
+  <h1>Online Application Form</h1>
+
+  <form action="insert.php" method="POST" enctype="multipart/form-data">
+    <label>Full Name: <input type="text" name="full_name" required></label>
+    <label>Password: <input type="password" name="password" required></label>
+    <label>Email: <input type="email" name="email" required></label>
+    <label>Age: <input type="number" name="age" min="1" max="100"></label>
+    <label>Phone: <input type="tel" name="phone"></label>
+    <label>Website: <input type="url" name="website"></label>
+    <label>Interest: <input type="search" name="search_key"></label>
+    <label>Date of Birth: <input type="date" name="birth_date"></label>
+    <label>Preferred Time: <input type="time" name="birth_time"></label>
+    <label>Appointment: <input type="datetime-local" name="appointment_datetime"></label>
+    <label>Month: <input type="month" name="birth_month"></label>
+    <label>Week: <input type="week" name="birth_week"></label>
+    <label>Favorite Color: <input type="color" name="fav_color"></label>
+
+    <label><input type="checkbox" name="agree_terms" value="1"> I agree to the terms</label>
+
+    <fieldset>
+      <legend>Gender</legend>
+      <label><input type="radio" name="gender" value="Male"> Male</label>
+      <label><input type="radio" name="gender" value="Female"> Female</label>
+      <label><input type="radio" name="gender" value="Other"> Other</label>
+    </fieldset>
+
+    <label>Experience Level: <input type="range" name="rating" min="0" max="10"></label>
+
+    <label>Profile Image: <input type="file" name="profile_image" accept="image/*"></label>
+    <label>Resume File: <input type="file" name="resume_file" accept=".pdf,.doc,.docx"></label>
+
+    <label>Notes:<br><textarea name="notes" rows="4"></textarea></label>
+
+    <input type="hidden" name="hidden_token" value="REGFORM_TOKEN_2025">
+
+    <div class="buttons">
+      <input type="submit" value="Submit">
+      <input type="reset" value="Reset">
+    </div>
+  </form>
+
+  <p><a href="display.php">View All Records</a></p>
+</div>
+</body>
+</html>
